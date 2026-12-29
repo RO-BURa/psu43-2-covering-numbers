@@ -1,0 +1,21 @@
+F:=GF(9);; J:=InvariantSesquilinearForm(GU(4,3)).matrix;; Print(J,"\n");
+pts:=List(NormedRowVectors(F^4));; for v in pts do ConvertToVectorRep(v,9); od; Sort(pts);;
+h:=function(u,v) return u*J*List(v,x->x^3); end;;
+iso:=Filtered(pts,v->h(v,v)=0*Z(3));; non:=Difference(pts,iso);; Print(Length(iso)," ",Length(non),"\n");
+P:=Concatenation(iso,non);;
+act:=function(f) return PermList(List(P,v->Position(P,NormedRowVector(f(v)))));end;;
+gens:=List(GeneratorsOfGroup(GU(4,3)),m->act(v->v*m));; frob:=act(v->List(v,x->x^3));;
+G:=Group(Concatenation(gens,[frob]));; Print(Size(G),"\n");
+q:=1;; 
+# tangent lines: q isotropic, n nonisotropic with h(q,n)=0
+line:=function(a,b) local S,u; S:=[]; for u in Concatenation([P[b]],List(F,c->P[a]+c*P[b])) do Add(S,Position(P,NormedRowVector(u))); od; return Set(S); end;;
+n0:=First([281..820],i->h(P[1],P[i])=0*Z(3));; l0:=line(1,n0);; L:=Orbit(G,l0,OnSets);; Print(Length(L)," ",l0,"\n");
+H:=Stabilizer(G,l0,OnSets);; Print("stab line ",Size(H),"\n");
+o:=OutputTextFile("tl_herm.txt",false);; for l in L do for x in l do AppendTo(o,x-1," "); od; AppendTo(o,"\n"); od; CloseStream(o);
+wr:=function(o,tag,K) local g,x; AppendTo(o,"K ",tag," ",Size(K),"\n"); for g in SmallGeneratingSet(K) do AppendTo(o,"g"); for x in [1..820] do AppendTo(o," ",x^g-1); od; AppendTo(o,"\n"); od; end;;
+o:=OutputTextFile("G.txt",false);; SetPrintFormattingStatus(o,false); wr(o,"G",G); CloseStream(o);
+N:=Difference(l0,[1]);;
+o:=OutputTextFile("lineT.txt",false);; SetPrintFormattingStatus(o,false);
+for k in [0..9] do C:=Combinations(N,k);; O:=OrbitsDomain(H,C,OnSets);; Print(k," ",List(O,Length),"\n");
+ for x in O do K:=Stabilizer(H,x[1],OnSets);; AppendTo(o,"T ",k," :"); for y in x[1] do AppendTo(o," ",y-1); od; AppendTo(o,"\n"); wr(o,Concatenation("t",String(k)),K); od; od; CloseStream(o);
+QUIT;

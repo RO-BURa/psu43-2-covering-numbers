@@ -1,0 +1,18 @@
+G = PrimitiveGroup(112,3), |G| = 6531840, socle of order 3265920, simple: true
+element orders and class sizes agree with the ATLAS table of U4(3).2_1
+maximal classes [order, conjugates]: [ [ 3265920, 1 ], [ 58320, 112 ], 
+  [ 51840, 126 ], [ 51840, 126 ], [ 40320, 162 ], [ 40320, 162 ], 
+  [ 23328, 280 ], [ 12096, 540 ], [ 11520, 567 ], [ 11520, 567 ], 
+  [ 2304, 2835 ], [ 1440, 4536 ], [ 1440, 4536 ] ]
+non-normal ones self-normalising: true
+same multiset of orders as the ATLAS maxes of U4(3).2_1: true
+generators in REP generate G: true
+REP action is a homomorphism: true, degree 14549
+cover: 
+360
+  members, all conjugates of non-normal maximal subgroups: true (indices as in\
+ REP: true)
+members by order: [ [ 12096, 54 ], [ 23328, 36 ], [ 40320, 162 ], 
+  [ 58320, 108 ] ]
+distinct elements outside the socle in the members: 3265920 of 3265920
+COVER CHECK true : sigma(G) <= 1 + 360 = 361

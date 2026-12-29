@@ -1,0 +1,38 @@
+classes (index): [112, 126, 126, 280, 540, 567, 567, 1296, 1296, 2835]  core: [0, 1, 2, 3, 4, 5, 6]  variables: 1446 + 3
+  outer rows 0: order 6, 45360 rows, members per class [5, 3, 6, 4, 0, 0, 1, 0, 0, 3]
+  outer rows 1: order 6, 181440 rows, members per class [2, 0, 0, 1, 3, 3, 1, 3, 3, 0]
+  outer rows 2: order 6, 15120 rows, members per class [1, 7, 6, 4, 0, 0, 9, 0, 0, 15]
+  outer rows 3: order 8, 102060 rows, members per class [0, 0, 2, 2, 2, 1, 1, 0, 0, 1]
+  outer rows 4: order 6, 30240 rows, members per class [7, 4, 3, 4, 0, 9, 0, 9, 9, 3]
+  outer rows 5: order 12, 68040 rows, members per class [0, 2, 0, 1, 4, 0, 0, 0, 0, 1]
+  outer rows 6: order 12, 136080 rows, members per class [1, 0, 1, 0, 0, 1, 0, 1, 1, 1]
+  outer rows 7: order 18, 20160 rows, members per class [1, 1, 0, 1, 0, 0, 0, 0, 0, 0]
+  outer rows 8: order 10, 163296 rows, members per class [0, 1, 1, 0, 0, 0, 2, 1, 1, 0]
+  inner rows 0: order 9, 6720 rows, members per class [1, 0, 3, 1, 0, 0, 0, 0, 0, 0]
+  inner rows 1: order 6, 45360 rows, members per class [1, 5, 2, 2, 0, 0, 3, 0, 0, 7]
+  inner rows 2: order 4, 102060 rows, members per class [4, 2, 2, 4, 0, 3, 3, 4, 4, 3]
+  inner rows 3: order 7, 155520 rows, members per class [0, 0, 0, 0, 1, 0, 0, 1, 1, 0]
+  inner rows 4: order 8, 102060 rows, members per class [0, 0, 0, 2, 2, 1, 1, 0, 0, 1]
+  inner rows 5: order 12, 68040 rows, members per class [0, 2, 2, 1, 2, 0, 0, 0, 0, 1]
+ok    the listed 343 members meet every outer row
+ok    a pair (line, b) has 27 rows; a member of class 5,7,8,9 lies in at most one of them
+ok    a pair (a, b) has 36 rows; a member of class 6,7,8 lies in at most 6 of them
+ok    a pair of collinear lines has 108 rows, all with the same point; coverage 18,6,2,6,6 for classes 4..8
+ok    they fall into 12 groups of 9; the U3(3) are the 18 edges of two K_{3,3} on the groups; another member has at most one row in a group and never meets both sides of a K_{3,3}
+ok    covers without the socle have at least 722 members (class linear program)
+ok    5 certificates (6282 inequalities with positive multipliers) are correct; smallest margin 0.061264
+ok    case 1AC: 1 certificates cover all possible counts
+ok    case 1AD: 1 certificates cover all possible counts
+ok    case 1BuC: 1 certificates cover all possible counts
+ok    case 1BuD: 3 certificates cover all possible counts
+ok    case 1BoC: 1 certificates cover all possible counts
+ok    case 1BoD: 1 certificates cover all possible counts
+ok    case 2AC: 1 certificates cover all possible counts
+ok    case 2AD: 1 certificates cover all possible counts
+ok    case 2BuC: 1 certificates cover all possible counts
+ok    case 2BuD: 2 certificates cover all possible counts
+ok    case 2BoC: 1 certificates cover all possible counts
+ok    case 2BoD: 2 certificates cover all possible counts
+so sigma(U4(3).2_2) = 344: at least 343 members besides the socle, at least 722 without it
+part 1 of 3, 155 s
+ALL CHECKS PASSED

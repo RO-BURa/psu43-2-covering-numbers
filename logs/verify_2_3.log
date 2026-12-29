@@ -1,0 +1,25 @@
+classes (index): [112, 162, 162, 280, 540, 2835, 4536, 4536, 4536, 8505]  core: [0, 1, 2, 4]  variables: 195 + 6
+  outer rows 0: order 12, 136080 rows, members per class [2, 0, 0, 3, 2, 1, 0, 0, 0, 0]
+  outer rows 1: order 8, 51030 rows, members per class [0, 2, 4, 0, 4, 3, 4, 0, 0, 3]
+  outer rows 2: order 24, 22680 rows, members per class [0, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+  outer rows 3: order 10, 163296 rows, members per class [0, 2, 0, 0, 0, 0, 1, 1, 1, 0]
+  outer rows 4: order 8, 204120 rows, members per class [2, 0, 2, 0, 0, 1, 0, 0, 2, 1]
+  outer rows 5: order 6, 181440 rows, members per class [0, 3, 1, 1, 3, 0, 1, 3, 0, 3]
+  inner rows 0: order 9, 1120 rows, members per class [1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  inner rows 1: order 6, 90720 rows, members per class [1, 0, 0, 2, 0, 7, 0, 0, 6, 0]
+  inner rows 2: order 7, 19440 rows, members per class [0, 1, 1, 0, 1, 0, 0, 0, 0, 0]
+  inner rows 3: order 8, 102060 rows, members per class [0, 0, 0, 2, 2, 1, 2, 2, 0, 1]
+ok    the listed 549 members meet every outer row
+ok    order 24: every point is in 81 rows {point, member of class 5}, every member of class 5 in 8
+ok    order 7 rows: one A, one B, one U3(3)
+ok    an A lies in 120 of them, with 120 different B and 120 different U3(3)
+ok    the rows used in the certificates contain no points
+ok    collinear lines: cliques of size 4, a line off a clique is collinear with exactly one of its members
+ok    436 certificates (46708 inequalities with positive multipliers) are correct; smallest margin 0.012300
+ok    all points in F, at most 268 other members: the 433 boxes cover all possible counts of the classes 0,1,2,4
+ok    a point is missing: 280 - v + c5 + rest >= 280 + (73/81) c5 + rest > 549
+ok    socle not in F, all A chosen: more than 269 members besides the points
+ok    socle not in F, an A missing (so at least 120 B and U3(3)): more than 269 members besides the points
+so sigma(U4(3).2_3) = 550: at least 549 members besides the socle, at least 550 without it
+part 1 of 1, 82 s
+ALL CHECKS PASSED
